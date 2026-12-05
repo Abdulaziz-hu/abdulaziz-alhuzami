@@ -16,7 +16,7 @@ Cybersecurity Student &bull; Audiophile &bull; Gamer
 
 ###
 
-_**Note:** I'm currently trying to learn **C & C++**_
+_**Note:** I'm currently learning **[C++](https://github.com/Abdulaziz-hu/cpp-journey)**_
 
 ### Tools & Environments
 <img src="assets/linux.svg" width="55" title="Linux"/>&nbsp;&nbsp;&nbsp;<img src="assets/wireshark.svg" width="55" title="Wireshark"/>&nbsp;&nbsp;&nbsp;<img src="assets/git.svg" width="55" title="Git"/>&nbsp;&nbsp;&nbsp;<img src="assets/vscode.svg" width="55" title="VS Code"/>&nbsp;&nbsp;&nbsp;<img src="assets/zed.svg" width="55" title="Zed"/>
